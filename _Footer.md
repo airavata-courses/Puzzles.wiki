@@ -10,10 +10,10 @@
 
 # **[Puzzles] Technologies Used**
 
-1. Frontend - Angular
-2. API gateway - Express Node JS
-3. Authentication Service - Google Authentication OAuth2, JWT (JSON Web Token) .
-4. Data retrieval and Plotting - Fast API Python, AWS S3.
-5. User History Service - Spring Boot Java, MySQL
-6. Profile service - Node JS, Mongo DB
-7. Communication Protocol - REST API
+1.  ## **Frontend** - Angular
+2. ## **API gateway** - Express Node JS
+3. ## **Authentication Service** - Google Authentication OAuth2, JWT (JSON Web Token) .
+4. ## **Data retrieval and Plotting** - Fast API Python, AWS S3.
+5. ## **User History Service** - Spring Boot Java, MySQL
+6. ## **Profile service** - Node JS, Mongo DB
+7. ## **Communication Protocol** - REST API
