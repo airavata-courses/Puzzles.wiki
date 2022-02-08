@@ -1,14 +1,14 @@
-# **[Puzzles] Napkin Diagram**
+# **Napkin Diagram**
 
 ![](https://user-images.githubusercontent.com/41895348/152666077-32fc80d8-b0cb-46be-8cdb-80ffa1af4d30.jpg)
 
 
-# **[Puzzles] Architecture Diagram**
+# **Architecture Diagram**
 
 ![](https://user-images.githubusercontent.com/57348155/152895174-fe3a5b99-056f-46c9-83af-25e361d31747.jpg)
 
 
-# **[Puzzles] Technologies Used**
+# **Technologies Used**
 
 ### 1. **Frontend** - Angular
 ### 2. **API gateway** - Express Node JS
@@ -18,9 +18,9 @@
 ### 6. **Profile service** - Node JS, Mongo DB
 ### 7. **Communication Protocol** - REST API
 
-# **[Puzzles] Services **
+# **Services **
 
-**## 1. API Gateway**
+**##1. API Gateway**
 - The gateway acts as the single point of contact for the frontend service and connects multiple microservices at the backend through REST APIS. 
 
 - Connecting microservices -
@@ -34,7 +34,7 @@
 - NodeJS
 - Jenkins (For CI)
 
-## **2. Authentication Service **
+##**2. Authentication Service **
 
 - The authentication service handles user registration, login and Google OAuth2 Sign-in. It handles the user session by using JWT which is passed from backend to frontend in the form of httpOnly cookie.
 
@@ -46,7 +46,7 @@
 - NodeJS
 - Jenkins (For CI)
 
-## **3. Profile Service **
+##**3. Profile Service **
 
 - The profile service is responsible for creating and updating user profiles received from Auth Service. It uses MongoDB for user profile storing and retrieving.
 
@@ -59,7 +59,7 @@
 - MongoDB
 - Jenkins (For CI)
 
-## **4. Radar Service **
+##**4. Radar Service **
 
 - The service fetches data from Nexrad data source (AWS S3) and generates a reflectivity graph which is then stored in the database using User History service
 
@@ -67,7 +67,7 @@
 - Python 3.3 and newer
 - PIP
 
-## **5. User History **
+##**5. User History **
 
 - This service stores the data which is currently searched by the user
 
