@@ -20,7 +20,7 @@
 
 # **Services**
 
-## **1. API Gateway**
+## **1. [API Gateway](https://github.com/airavata-courses/Puzzles/tree/p1-gateway)**
 
 - The gateway acts as the single point of contact for the frontend service and connects multiple microservices at the backend through REST APIS. 
 
