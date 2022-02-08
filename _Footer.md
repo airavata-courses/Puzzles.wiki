@@ -18,7 +18,7 @@
 ### 6. **Profile service** - Node JS, Mongo DB
 ### 7. **Communication Protocol** - REST API
 
-# **Services **
+# **Services**
 
 ## **1. API Gateway**
 
