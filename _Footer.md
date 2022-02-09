@@ -73,6 +73,9 @@
 ## **5. [User History](https://github.com/airavata-courses/Puzzles/tree/p1-history)**
 
 - This service stores the data which is currently searched by the user
+### Prerequisites
+- Java : openjdk 11.0.13 2021-10-19
+- MySql : mysql  Ver 8.0.28
 
 
 
