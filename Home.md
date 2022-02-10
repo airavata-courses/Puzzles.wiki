@@ -35,7 +35,6 @@
   3. Radar Service
   4. User History
 
----
 
 ### **2. [Authentication Service](https://github.com/airavata-courses/Puzzles/tree/p1-auth)**
 
@@ -45,7 +44,6 @@
   1. Gateway Service
   2. Profile Service
 
----
 
 ### **3. [Profile Service](https://github.com/airavata-courses/Puzzles/tree/p1-profile)**
 
@@ -55,13 +53,11 @@
   1. Gateway Service
   2. Authentication Service
 
----
 
 ### **4. [Radar Service](https://github.com/airavata-courses/Puzzles/tree/p1-radar)**
 
 - The service fetches data from Nexrad data source (AWS S3) and generates a reflectivity graph which is then stored in the database using User History service
 
----
 
 ### **5. [User History](https://github.com/airavata-courses/Puzzles/tree/p1-history)**
 
