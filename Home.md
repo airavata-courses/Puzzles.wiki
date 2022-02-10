@@ -14,13 +14,13 @@
 
 ## **Technologies Used**
 
-#### 1. **Frontend** - Angular
-#### 2. **API gateway** - Express Node JS
-#### 3. **Authentication Service** - Google Authentication OAuth2, JWT (JSON Web Token) .
-#### 4. **Data retrieval and Plotting** - Fast API Python, AWS S3.
-#### 5. **User History Service** - Spring Boot Java, MySQL
-#### 6. **Profile service** - Node JS, Mongo DB
-#### 7. **Communication Protocol** - REST API
+1. **Frontend** - Angular
+2. **API gateway** - Express Node JS
+3. **Authentication Service** - Google Authentication OAuth2, JWT (JSON Web Token) .
+4. **Data retrieval and Plotting** - Fast API Python, AWS S3.
+5. **User History Service** - Spring Boot Java, MySQL
+6. **Profile service** - Node JS, Mongo DB
+7. **Communication Protocol** - REST API
 
 ## **Services**
 
@@ -35,10 +35,6 @@
   3. Radar Service
   4. User History
 
-### Prerequisites
-- NodeJS
-- Jenkins (For CI)
-
 ---
 
 ### **2. [Authentication Service](https://github.com/airavata-courses/Puzzles/tree/p1-auth)**
@@ -48,10 +44,6 @@
 - Connecting microservices -
   1. Gateway Service
   2. Profile Service
-
-### Prerequisites
-- NodeJS
-- Jenkins (For CI)
 
 ---
 
@@ -63,26 +55,15 @@
   1. Gateway Service
   2. Authentication Service
 
-### Prerequisites
-- NodeJS
-- MongoDB
-- Jenkins (For CI)
-
 ---
 
 ### **4. [Radar Service](https://github.com/airavata-courses/Puzzles/tree/p1-radar)**
 
 - The service fetches data from Nexrad data source (AWS S3) and generates a reflectivity graph which is then stored in the database using User History service
 
-### Prerequisites
-- Python 3.3 and newer
-- PIP
-
 ---
 
 ### **5. [User History](https://github.com/airavata-courses/Puzzles/tree/p1-history)**
 
 - This service stores the data which is currently searched by the user
-### Prerequisites
-- Java : openjdk 11.0.13 2021-10-19
-- MySql : mysql  Ver 8.0.28
+
