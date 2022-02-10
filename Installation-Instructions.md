@@ -28,7 +28,7 @@ npm start
 
 ## Gateway Micro service installation instruction
 
-# To run the following service/server
+### To run the following service/server
 ``` 
 cd ./p1-gateway-service
 ```
@@ -54,7 +54,7 @@ java -jar <path to SpringBootSearchServiceProject-0.0.1-SNAPSHOT.jar>
 
 ## Profile Micro Service Installation Instruction
 
-## To run the following service/server
+### To run the following service/server
 
 ``` 
 cd ./p1-profile-service
@@ -70,7 +70,6 @@ npm start
 
 ## Radar Micro Service using Flask Installation Instructions
 
- Installation steps - 
 **Install virtual enviroment package**
 ```
 python -m pip install --user virtualenv
