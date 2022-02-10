@@ -68,7 +68,7 @@ npm start
 
 <hr>
 
-## Radar Micro Service using Flask Installation Instructions
+## Radar Micro Service
 
 **Install virtual enviroment package**
 ```
