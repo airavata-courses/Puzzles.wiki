@@ -5,17 +5,12 @@
 ### Steps
 - Clone git repository
 ```
-git clone https://github.com/airavata-courses/Puzzles.git
+git clone -b p1-developer https://github.com/airavata-courses/Puzzles.git
 ```
 
 - Go to Puzzles directory 
 ```
 cd Puzzles
-```
-
-- Checkout p1-developer branch
-```
-git checkout p1-developer
 ```
 
 - Run application
